@@ -1449,4 +1449,9 @@ UID: nvpdomtcwb2fb
 PUNISHMENT: BAN
 REASON: Slur
 END_DATE: 0
+NAME: ScoobyJew6785
+UID: zgomdqjlwf3de
+PUNISHMENT: BAN
+REASON: inappropriate username
+END_DATE: 1799539200
 L!ListEnd
