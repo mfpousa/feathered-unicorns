@@ -1454,4 +1454,9 @@ UID: zgomdqjlwf3de
 PUNISHMENT: BAN
 REASON: inappropriate username
 END_DATE: 1799539200
+NAME: Pugsley_dingleberry
+UID: rxamtougpa1ec
+PUNISHMENT: MUTE
+REASON: Harrassment/Toxicity
+END_DATE: 0
 L!ListEnd
