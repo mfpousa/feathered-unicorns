@@ -1459,4 +1459,9 @@ UID: rxamtougpa1ec
 PUNISHMENT: MUTE
 REASON: Harrassment/Toxicity
 END_DATE: 0
+NAME: wet_milk3443
+UID: dqahhvdnhh091
+PUNISHMENT: BAN
+REASON: hacking
+END_DATE: 0
 L!ListEnd
