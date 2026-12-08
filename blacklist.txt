@@ -1464,4 +1464,9 @@ UID: rehrrpapps2eb
 PUNISHMENT: BAN
 REASON: username
 END_DATE: 0
+NAME: ♘
+UID: xftqaiawb08c
+PUNISHMENT: BAN
+REASON: hacker
+END_DATE: 0
 L!ListEnd
