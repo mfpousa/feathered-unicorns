@@ -1474,4 +1474,9 @@ UID: tnbnlgjtjv101
 PUNISHMENT: BAN
 REASON: cheating
 END_DATE: 0
+NAME: NordicWarlock
+UID: hczvsuzyar1c2
+PUNISHMENT: BAN
+REASON: exploiting contractors kick mechanics to get someone kicked from every lobby
+END_DATE: 1801440000
 L!ListEnd
