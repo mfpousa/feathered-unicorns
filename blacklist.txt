@@ -1479,4 +1479,9 @@ UID: hczvsuzyar1c2
 PUNISHMENT: BAN
 REASON: exploiting contractors kick mechanics to get someone kicked from every lobby
 END_DATE: 1801440000
+NAME: ♤♧♡◇
+UID: cmmgcjlefk159
+PUNISHMENT: BAN
+REASON: cheating
+END_DATE: 0
 L!ListEnd
